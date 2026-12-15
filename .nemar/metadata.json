@@ -1,0 +1,78 @@
+{
+  "version": "2.0",
+  "pipeline_stage": "validated",
+  "authors": {
+    "Vincent van Hees": {
+      "orcid": "0000-0003-0182-9008",
+      "affiliations": [
+        {
+          "name": "Netherlands eScience Center"
+        }
+      ]
+    },
+    "Wim Otte": {}
+  },
+  "related_identifiers": [
+    {
+      "identifier": "10.5281/zenodo.1252141",
+      "identifier_type": "DOI",
+      "relation_type": "IsDerivedFrom"
+    },
+    {
+      "identifier": "https://github.com/nemarDatasets/nm001666",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "https://nemar.org/dataset/nm001666",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
+    }
+  ],
+  "title": "EEG data collected with Emotiv device in people with epilepsy and controls in Guinea-Bissau and Nigeria",
+  "license": "CC-BY-4.0",
+  "dataset_type": "raw",
+  "resource_type_general": "Dataset",
+  "modalities": [
+    "eeg"
+  ],
+  "resource_type_specific": "EEG Dataset",
+  "sizes": [
+    "816 MB (381 files)"
+  ],
+  "formats": [
+    ".eeg",
+    ".json",
+    ".tsv",
+    ".vhdr",
+    ".vmrk"
+  ],
+  "description": "Resting-state EEG recordings acquired with a low-cost 14-channel Emotiv EPOC headset from people with epilepsy and healthy controls in two West African settings, Guinea-Bissau and Nigeria. The dataset contains 5-minute recordings sampled at 128 Hz from 317 subjects across two cohorts, with eyes-open or eyes-closed starting conditions. It supports research on portable, low-resource EEG for epilepsy assessment.",
+  "methods_description": "Resting-state EEG was recorded for about 5 minutes with an Emotiv EPOC headset (14 channels, 128 Hz). Each recording began with either eyes-open or eyes-closed, with the order randomized across participants. Data were collected in collaboration with local health workers and converted to BrainVision format. Gyroscope channels are stored as MISC channels.",
+  "keywords": [
+    {
+      "term": "EEG"
+    },
+    {
+      "term": "Epilepsy",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D004827"
+    },
+    {
+      "term": "resting-state"
+    },
+    {
+      "term": "Emotiv EPOC"
+    },
+    {
+      "term": "low-resource settings"
+    },
+    {
+      "term": "Guinea-Bissau"
+    },
+    {
+      "term": "Nigeria"
+    }
+  ],
+  "source_hash": "8b3be7e1af455ccd0080266763c3ee930e1b6f7fd3392864dbe810fee517969e"
+}
