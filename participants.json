@@ -1,0 +1,14 @@
+{
+  "group": {
+    "Description": "epilepsy or control"
+  },
+  "cohort": {
+    "Description": "country of data collection (guinea-bissau or nigeria)"
+  },
+  "original_subject_id": {
+    "Description": "Subject ID in the upstream metadata CSV"
+  },
+  "eyes_condition": {
+    "Description": "Eye condition at start of recording"
+  }
+}
