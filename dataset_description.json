@@ -1,0 +1,30 @@
+{
+  "Name": "EEG data collected with Emotiv device in people with epilepsy and controls in Guinea-Bissau and Nigeria",
+  "BIDSVersion": "1.9.0",
+  "DatasetType": "raw",
+  "License": "CC-BY-4.0",
+  "Authors": [
+    "Vincent van Hees",
+    "Wim Otte"
+  ],
+  "Acknowledgements": "Collected in collaboration with local health workers in Guinea-Bissau and Nigeria.",
+  "HowToAcknowledge": "Please cite 10.5281/zenodo.1252141",
+  "ReferencesAndLinks": [
+    "https://doi.org/10.5281/zenodo.1252141",
+    "https://www.biorxiv.org/content/early/2018/05/17/324954"
+  ],
+  "SourceDatasets": [
+    {
+      "URL": "https://zenodo.org/records/1252141",
+      "DOI": "10.5281/zenodo.1252141",
+      "Version": "1.0"
+    }
+  ],
+  "GeneratedBy": [
+    {
+      "Name": "MNE-BIDS",
+      "Version": "0.20.0",
+      "CodeURL": "https://mne.tools/mne-bids/"
+    }
+  ]
+}

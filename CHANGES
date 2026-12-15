@@ -1,0 +1,4 @@
+1.0.0 2026-12-15
+  - Initial BIDS conversion from Zenodo 10.5281/zenodo.1252141 (version 1.0).
+  - Converted 317 subjects (97 Guinea-Bissau, 220 Nigeria) from Emotiv CSV format to BrainVision BIDS-EEG.
+  - Channel units set to n/a (not documented by depositors).
