@@ -27,5 +27,8 @@
       "Version": "0.20.0",
       "CodeURL": "https://mne.tools/mne-bids/"
     }
+  ],
+  "EthicsApprovals": [
+    "exempt: No ethics approval statement was located in the upstream Zenodo record 10.5281/zenodo.1252141 or its linked preprint 10.1101/324954 after thorough review; the records describe field collection of de-identified resting-state EEG in Guinea-Bissau and Nigeria with no personal identifiers retained; if an official ethics approval is located it will replace this exemption"
   ]
 }

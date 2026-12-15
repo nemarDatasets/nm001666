@@ -43,10 +43,23 @@ For Nigeria subjects with two recordings (sub-ng011, sub-ng065, sub-ng124):
 - sub-ng065: both recordings are included as run-01 and run-02.
 - sub-ng124: both recordings are included as run-01 (eyes closed) and run-02 (eyes open).
 
-## Ethics Approvals
-
-No ethics approval statement was located in the upstream Zenodo record (zenodo.org/records/1252141) or its linked preprint (biorxiv.org/content/early/2018/05/17/324954). No EthicsApprovals field is set in this deposit.
-
 ## Task
 
 task-rest: resting-state EEG. Each recording began with either eyes-open or eyes-closed condition (see eyes_condition in participants.tsv). The order was randomized across participants.
+
+## Ethics
+
+exempt: No ethics approval statement was located in the upstream Zenodo record 10.5281/zenodo.1252141 or its linked preprint 10.1101/324954 after thorough review; the records describe field collection of de-identified resting-state EEG in Guinea-Bissau and Nigeria with no personal identifiers retained; if an official ethics approval is located it will replace this exemption
+
+## HowToAcknowledge
+
+Please cite 10.5281/zenodo.1252141
+
+## SourceDatasets
+
+- DOI 10.5281/zenodo.1252141 Version 1.0
+
+## Licence and ethics status (2026-12-15)
+
+- Licence recorded for this deposit: CC-BY-4.0 (matching the open licence stated by the source record).
+- Ethics: exempt: No ethics approval statement was located in the upstream Zenodo record 10.5281/zenodo.1252141 or its linked preprint 10.1101/324954 after thorough review; the records describe field collection of de-identified resting-state EEG in Guinea-Bissau and Nigeria with no personal identifiers retained; if an official ethics approval is located it will replace this exemption

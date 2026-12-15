@@ -1,9 +1,11 @@
-* annex.largefiles=anything
+* text=auto
+*.eeg annex.largefiles=anything
 *.html annex.largefiles=nothing
 *.json annex.largefiles=nothing
 *.tsv annex.largefiles=nothing
 *.vhdr annex.largefiles=nothing
 *.vmrk annex.largefiles=nothing
-README annex.largefiles=nothing
+README* annex.largefiles=nothing
 CHANGES annex.largefiles=nothing
 LICENSE annex.largefiles=nothing
+derivatives/neuralreport/** annex.largefiles=nothing
