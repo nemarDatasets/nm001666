@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "EEG data collected with Emotiv device in people with epilepsy and controls in Guinea-Bissau and Nigeria",
-  "description": "Resting-state EEG recorded with a consumer-grade 14-channel Emotiv EPOC headset in people with epilepsy and healthy controls from two cohorts: Guinea-Bissau (97 subjects, collected 2020) and Nigeria (220 subjects, collected 2016). Each recording lasts about 5 minutes at 128 Hz, starting with either an eyes-open or an eyes-closed condition. The dataset supports research on affordable EEG-based epilepsy classification in low-resource settings in sub-Saharan Africa.",
-  "methods_description": "Five-minute resting-state EEG was recorded with an Emotiv EPOC headset (14 channels: AF3, AF4, F3, F4, F7, F8, FC5, FC6, O1, O2, P7, P8, T7, T8) at 128 Hz. Gyroscope channels were stored as MISC channels. Eyes-open or eyes-closed was the starting condition, randomized across participants. Recordings were converted to BIDS in BrainVision format.",
+  "description": "Resting-state EEG recorded with a consumer-grade Emotiv EPOC headset (14 channels, 128 Hz, 5 minutes) from people with epilepsy and healthy controls in Guinea-Bissau and Nigeria. The BIDS conversion contains 317 subject labels across two cohorts: 97 from Guinea-Bissau and 220 from Nigeria. The data support research on automatic epilepsy classification with affordable EEG in low-resource settings.",
+  "methods_description": "Five-minute resting-state EEG was recorded with an Emotiv EPOC headset (14 channels: AF3, AF4, F3, F4, F7, F8, FC5, FC6, O1, O2, P7, P8, T7, T8) at 128 Hz. Each recording started with either eyes open or eyes closed, with the order randomized across participants. Gyroscope channels were stored as MISC channels. Data were converted to BrainVision format.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -76,7 +76,8 @@
     ".md",
     ".tsv",
     ".vhdr",
-    ".vmrk"
+    ".vmrk",
+    ".yml"
   ],
-  "source_hash": "2d02ed18f539faac4c293fe435c393bc095217b40ef43a18c4c9dab9cb650f20"
+  "source_hash": "3965a58ddb4d96eddce59deda57aeaae3b763317ebe47451a17b458139801164"
 }
