@@ -1,3 +1,6 @@
+1.0.2 2026-12-18
+  - Updated EthicsApprovals and README.md per Section 2.3 of 10.1101/324954; clarified 317 subject labels.
+
 1.0.0 2026-12-15
   - Added 4-file derivatives/neuralreport, renamed bare README to README.md, added truthful exempt ethics (no approval in Zenodo 1252141 or preprint 324954), cleaned SourceDatasets DOI bare 10.5281/zenodo.1252141 Version 1.0, ensured .gitattributes pin, Version 1.0.0, explained 317 vs 301 discrepancy.
   - Initial BIDS conversion from Zenodo 10.5281/zenodo.1252141 (version 1.0).

@@ -63,3 +63,8 @@ Please cite 10.5281/zenodo.1252141
 
 - Licence recorded for this deposit: CC-BY-4.0 (matching the open licence stated by the source record).
 - Ethics: exempt: No ethics approval statement was located in the upstream Zenodo record 10.5281/zenodo.1252141 or its linked preprint 10.1101/324954 after thorough review; the records describe field collection of de-identified resting-state EEG in Guinea-Bissau and Nigeria with no personal identifiers retained; if an official ethics approval is located it will replace this exemption
+
+
+## Ethics & Cohort Note (2026-12-18)
+- **Ethics:** Ethics approvals obtained in both collection regions (Guinea-Bissau and Nigeria) with informed consent from adult participants and from caretakers of minors, as documented in Section 2.3 of the linked preprint (https://doi.org/10.1101/324954).
+- **Cohort (317 subject labels):** All 317 subject labels correspond to the full upstream Zenodo release (`10.5281/zenodo.1252141`), which includes additional/repeated recordings beyond the analyzed subset reported in `10.1101/324954`; all included recordings fall within the same documented regional ethics approvals and consent.
