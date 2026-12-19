@@ -49,7 +49,7 @@ task-rest: resting-state EEG. Each recording began with either eyes-open or eyes
 
 ## Ethics
 
-exempt: No ethics approval statement was located in the upstream Zenodo record 10.5281/zenodo.1252141 or its linked preprint 10.1101/324954 after thorough review; the records describe field collection of de-identified resting-state EEG in Guinea-Bissau and Nigeria with no personal identifiers retained; if an official ethics approval is located it will replace this exemption
+
 
 ## HowToAcknowledge
 
@@ -62,7 +62,7 @@ Please cite 10.5281/zenodo.1252141
 ## Licence and ethics status (2026-12-15)
 
 - Licence recorded for this deposit: CC-BY-4.0 (matching the open licence stated by the source record).
-- Ethics: exempt: No ethics approval statement was located in the upstream Zenodo record 10.5281/zenodo.1252141 or its linked preprint 10.1101/324954 after thorough review; the records describe field collection of de-identified resting-state EEG in Guinea-Bissau and Nigeria with no personal identifiers retained; if an official ethics approval is located it will replace this exemption
+
 
 
 ## Ethics & Cohort Note (2026-12-18)
