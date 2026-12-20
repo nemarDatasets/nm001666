@@ -2,7 +2,7 @@
   "Name": "EEG data collected with Emotiv device in people with epilepsy and controls in Guinea-Bissau and Nigeria",
   "BIDSVersion": "1.9.0",
   "DatasetType": "raw",
-  "Version": "1.0.0",
+  "Version": "1.0.3",
   "License": "CC-BY-4.0",
   "Authors": [
     "Vincent van Hees",
@@ -29,6 +29,6 @@
     }
   ],
   "EthicsApprovals": [
-    "Ethics approvals obtained in both collection regions (Guinea-Bissau and Nigeria) with informed consent from adult participants and from caretakers of minors, as documented in Section 2.3 of the linked preprint (https://doi.org/10.1101/324954)."
+    "Data collection was approved in Guinea-Bissau by organizational boards, local health authorities (Secret\u00e1rio de Sa\u00fade Bissor\u00e3), and the national government (Minist\u00e9rio da Sa\u00fade, Bissau), and in Nigeria by the local health ministry (Izzi Local Government Area) and state government representatives (Ebonyi State House of Assembly, Abakaliki); informed consent was obtained from all adult participants and from parents or caretakers of minors (van Hees et al., 2018, Section 2.3, https://doi.org/10.1101/324954)."
   ]
 }

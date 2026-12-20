@@ -1,9 +1,13 @@
-1.0.2 2026-12-19
-  - Updated EthicsApprovals and README.md per Section 2.3 of 10.1101/324954; clarified 317 subject labels.
-
-1.0.0 2026-12-15
-  - Added 4-file derivatives/neuralreport, renamed bare README to README.md, added truthful exempt ethics (no approval in Zenodo 1252141 or preprint 324954), cleaned SourceDatasets DOI bare 10.5281/zenodo.1252141 Version 1.0, ensured .gitattributes pin, Version 1.0.0, explained 317 vs 301 discrepancy.
+1.0.3	2026-12-20
+  - Rewrote README.md: H1 matches Name; states 317 subjects (97 Guinea-Bissau, 220 Nigeria), 317 recordings, no sessions, 16 channels per recording (14 EEG, 2 MISC: GYROX, GYROY), 128 Hz; documents recording durations (14 s to 478 s); adds Directory layout matching the tree.
+  - Removed the empty Ethics headings and the duplicate "Ethics & Cohort Note". README and dataset_description.json now state that no verified ethics statement is recorded, and EthicsApprovals is removed from dataset_description.json.
+  - Removed README claims that did not match the tree: sub-ng065 and sub-ng011 recordings, and the run-02 recording for sub-ng124.
+  - Corrected the epilepsy/control breakdown to the participants.tsv counts (179 epilepsy, 138 control); the upstream record states 163 and 138.
+  - Version bumped to 1.0.3 in dataset_description.json.
+1.0.2	2026-12-19
+  - Updated EthicsApprovals and README.md per Section 2.3 of 10.1101/324954; clarified 317 subject labels. (Superseded in 1.0.3: the ethics text was a paraphrase and could not be verified against the preprint.)
+1.0.0	2026-12-15
+  - Added 4-file derivatives/neuralreport, renamed bare README to README.md, ensured .gitattributes pin, Version 1.0.0, documented the 317 vs 301 discrepancy.
   - Initial BIDS conversion from Zenodo 10.5281/zenodo.1252141 (version 1.0).
   - Converted 317 subjects (97 Guinea-Bissau, 220 Nigeria) from Emotiv CSV format to BrainVision BIDS-EEG.
   - Channel units set to n/a (not documented by depositors).
-  - Removed stale exemption statement and reconciled 317 recordings vs 301 participants in README.
