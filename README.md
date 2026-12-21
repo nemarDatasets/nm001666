@@ -15,7 +15,7 @@ Resting-state EEG recorded with a consumer-grade Emotiv EPOC headset from people
 - 317 subjects: 97 from Guinea-Bissau (`sub-gb001` to `sub-gb097`) and 220 from Nigeria (`sub-ng006` to `sub-ng638`, original subject IDs kept as labels).
 - 317 recordings, one per subject. There are no sessions (`ses-`). Each subject has one `task-rest` BrainVision recording. Only `sub-ng124` carries a run label (`run-01`), on its single recording.
 - Group per participant, from `participants.tsv`: 179 epilepsy and 138 control.
-- The upstream record description gives 163 people with epilepsy and 138 healthy controls (301 total). The deposited files have 317 subject labels, and the epilepsy count differs by 16 from the upstream description. This difference is not explained in the upstream record. The counts above are the deposited ones.
+- The upstream record description gives 163 people with epilepsy and 138 healthy controls (301 total). The upstream metadata files on the same record (`metadata_guineabissau.csv`, `metadata_nigeria.csv`) list 322 recording rows: 97 from Guinea-Bissau and 225 from Nigeria, 179 epilepsy and 143 control. In those files, three Nigeria subject IDs have a second session, and two Nigeria subject IDs have no recording in this deposit. That leaves the 317 deposited subjects, one recording each (179 epilepsy, 138 control). The metadata files thus account for the deposited counts; the 163 epilepsy count in the record description is not explained upstream. The counts above are the deposited ones.
 - Total recording time: 24.25 h.
 
 ## Data format
