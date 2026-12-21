@@ -1,6 +1,7 @@
 1.0.4	2026-12-21
   - Removed duplicate contradictory Ethics section from README.md leaving the verified Guinea-Bissau and Ebonyi/Izzi Nigeria EthicsApprovals citing van Hees et al. (2018, Section 2.3, doi:10.1101/324954).
   - Reconciled derivatives/neuralreport/ (README.md, summary.json, report.html) and README.md Derivatives section to 317 subjects, 317 recordings, and 24.25 h (removing stale 321/44.6 h and 'ethics exempt' wording); fixed inaccurate 1.0.3 CHANGES wording and bumped Version to 1.0.4.
+  - 2026-12-21: Set Manufacturer to Emotiv (was Brain Products) in all 317 *_eeg.json sidecars, per the upstream record (Emotiv device); rewrote the README sentence on the 317 vs 301 subject difference to cite the upstream metadata CSVs (322 recording rows: 97 Guinea-Bissau, 225 Nigeria; 179 epilepsy, 143 control).
 1.0.3	2026-12-20
   - Rewrote README.md: H1 matches Name; states 317 subjects (97 Guinea-Bissau, 220 Nigeria), 317 recordings, no sessions, 16 channels per recording (14 EEG, 2 MISC: GYROX, GYROY), 128 Hz; documents recording durations (14 s to 478 s); adds Directory layout matching the tree; restored verified EthicsApprovals from 10.1101/324954 Section 2.3 and wrote official CC-BY-4.0 LICENSE.
   - Removed README claims that did not match the tree: sub-ng065 and sub-ng011 recordings, and the run-02 recording for sub-ng124.
