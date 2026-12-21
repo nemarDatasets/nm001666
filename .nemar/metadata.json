@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "EEG data collected with Emotiv device in people with epilepsy and controls in Guinea-Bissau and Nigeria",
-  "description": "Resting-state EEG recorded with a consumer-grade 14-channel Emotiv EPOC headset from people with epilepsy and healthy controls in two cohorts, Guinea-Bissau and Nigeria. The dataset comprises 317 subjects with one recording each (about 24 hours in total), converted to BIDS in BrainVision format. Eyes-open and eyes-closed protocols were used. It supports research on affordable EEG-based epilepsy classification in low-resource settings.",
-  "methods_description": "Resting-state EEG was acquired with an Emotiv EPOC headset (14 EEG channels in the extended 10/20 system plus 2 gyroscope channels) at 128 Hz. Recordings lasted from 14 s to 478 s, typically about 5 minutes, under eyes-closed, eyes-open, or combined protocols. The Emotiv CSV exports were converted to BIDS BrainVision format.",
+  "description": "Resting-state EEG recorded with a consumer-grade 14-channel Emotiv EPOC headset from people with epilepsy and healthy controls in two cohorts, in Guinea-Bissau and Nigeria. The BIDS dataset contains 317 recordings, one per subject, totalling about 24 hours. Eyes-open and eyes-closed protocols are included. The data support research on affordable EEG-based epilepsy classification in low-resource settings.",
+  "methods_description": "Resting-state EEG was recorded with an Emotiv EPOC headset (14 EEG channels in extended 10/20 placement plus 2 gyroscope channels) at 128 Hz. Recordings last 14 to 478 s, typically about 5 minutes, under eyes-closed, eyes-open, or combined protocols. Upstream Emotiv CSV exports were converted to BIDS in BrainVision format.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -25,11 +25,6 @@
       "term": "Epilepsy",
       "subject_scheme": "MeSH",
       "value_uri": "http://id.nlm.nih.gov/mesh/D004827"
-    },
-    {
-      "term": "Electroencephalography",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D004569"
     },
     {
       "term": "resting state"
@@ -84,5 +79,5 @@
     ".vmrk",
     ".yml"
   ],
-  "source_hash": "b2f16c4ff030573f97bcc1390b2e087f1477ef9fd00063677290e5fdb1f17897"
+  "source_hash": "11c77ff2872228ade401c782217feff3e83fa64fde3500baff1becd33f8dc3ee"
 }
