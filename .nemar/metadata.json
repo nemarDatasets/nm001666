@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "EEG data collected with Emotiv device in people with epilepsy and controls in Guinea-Bissau and Nigeria",
-  "description": "Resting-state EEG recorded with a consumer-grade Emotiv EPOC headset from people with epilepsy and healthy controls in two cohorts, in Guinea-Bissau and Nigeria. The dataset contains 317 single-recording subjects, with eyes-open, eyes-closed, or combined protocols. It supports research on affordable EEG-based epilepsy classification in rural sub-Saharan Africa. Recordings were converted from the original Emotiv CSV exports to BIDS in BrainVision format.",
-  "methods_description": "Resting-state EEG was recorded with a 14-channel Emotiv EPOC headset (AF3, AF4, F3, F4, F7, F8, FC5, FC6, O1, O2, P7, P8, T7, T8) plus 2 gyroscope channels, sampled at 128 Hz. Recordings last 14 s to 478 s, typically about 5 minutes. Eye condition was open, closed, or a combination of the two, depending on the subject. Data were collected with local health workers.",
+  "description": "Resting-state EEG recorded with a consumer-grade 14-channel Emotiv EPOC headset from people with epilepsy and healthy controls in two cohorts, Guinea-Bissau and Nigeria. The dataset comprises 317 subjects with one recording each (about 24 hours in total), converted to BIDS in BrainVision format. Eyes-open and eyes-closed protocols were used. It supports research on affordable EEG-based epilepsy classification in low-resource settings.",
+  "methods_description": "Resting-state EEG was acquired with an Emotiv EPOC headset (14 EEG channels in the extended 10/20 system plus 2 gyroscope channels) at 128 Hz. Recordings lasted from 14 s to 478 s, typically about 5 minutes, under eyes-closed, eyes-open, or combined protocols. The Emotiv CSV exports were converted to BIDS BrainVision format.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -27,19 +27,21 @@
       "value_uri": "http://id.nlm.nih.gov/mesh/D004827"
     },
     {
-      "term": "Emotiv EPOC"
-    },
-    {
-      "term": "consumer-grade EEG"
+      "term": "Electroencephalography",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D004569"
     },
     {
       "term": "resting state"
     },
     {
-      "term": "Guinea-Bissau"
+      "term": "consumer-grade EEG"
     },
     {
-      "term": "Nigeria"
+      "term": "Emotiv EPOC"
+    },
+    {
+      "term": "sub-Saharan Africa"
     }
   ],
   "related_identifiers": [
@@ -82,5 +84,5 @@
     ".vmrk",
     ".yml"
   ],
-  "source_hash": "b2673d1846121077d148be6a313654cb3e98f0e40d4e1b90fae582b98955899b"
+  "source_hash": "b2f16c4ff030573f97bcc1390b2e087f1477ef9fd00063677290e5fdb1f17897"
 }
