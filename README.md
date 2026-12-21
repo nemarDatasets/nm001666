@@ -1,3 +1,5 @@
+[![DOI](https://img.shields.io/badge/DOI-10.82901%2Fnemar.nm001666-blue)](https://doi.org/10.82901/nemar.nm001666)
+
 # EEG data collected with Emotiv device in people with epilepsy and controls in Guinea-Bissau and Nigeria
 
 Resting-state EEG recorded with a consumer-grade Emotiv EPOC headset from people with epilepsy and healthy controls in two cohorts, Guinea-Bissau and Nigeria. The recordings were converted from the upstream Emotiv CSV exports to BIDS (BrainVision format). Any preprocessing by the original depositors is not documented upstream.
