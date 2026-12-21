@@ -1,1 +1,1 @@
-{"dataset_id":"nm001666","dataset":"EEG data collected with Emotiv device in people with epilepsy and controls in Guinea-Bissau and Nigeria","n_subjects":317,"n_recordings":321,"recording_hours":44.6,"modality":"eeg","source_doi":"10.5281/zenodo.1252141","qc_passed":true}
+{"dataset_id": "nm001666", "dataset": "EEG data collected with Emotiv device in people with epilepsy and controls in Guinea-Bissau and Nigeria", "n_subjects": 317, "n_recordings": 317, "recording_hours": 24.25, "modality": "eeg", "source_doi": "10.5281/zenodo.1252141", "qc_passed": true}
