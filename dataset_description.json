@@ -2,7 +2,7 @@
   "Name": "EEG data collected with Emotiv device in people with epilepsy and controls in Guinea-Bissau and Nigeria",
   "BIDSVersion": "1.9.0",
   "DatasetType": "raw",
-  "Version": "1.0.4",
+  "Version": "1.0.5",
   "License": "CC-BY-4.0",
   "Authors": [
     "Vincent van Hees",

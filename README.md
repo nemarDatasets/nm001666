@@ -48,6 +48,10 @@ Resting-state EEG recorded with a consumer-grade Emotiv EPOC headset from people
 
 `task-rest`: resting-state EEG. The eye condition for each recording is in `eyes_condition`.
 
+## Eye states of the Nigeria recordings (added in 1.0.5)
+
+For the 220 Nigeria participants, `eyes_condition` (`closed`, `open`) is the upstream `first_condition` column of `metadata_nigeria.csv`: the eye state at the start of the recording, as `participants.json` says, not the state of the whole recording. The Zenodo record describes the protocol: "Experiments started either with two minutes of eyes closed or two minutes of eyes open which was randomized across participants. The order of the experiment is clarified in the meta-data files." The Guinea-Bissau values (`Eyes.condition` upstream) name both states. The switch between states is not marked in the recordings. The upstream metadata files also hold free-text remarks for 23 of the 97 Guinea-Bissau rows and 149 of the 225 Nigeria rows, some of which report deviations from the protocol (for example "4min closed, 2min open", "eyes closed at 2:40"); they are not copied to this dataset. Receipt: `code/receipts/2026-12-24_nigeria-first-eye-state.md`.
+
 ## Directory layout
 
 ```
