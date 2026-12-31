@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "EEG data collected with Emotiv device in people with epilepsy and controls in Guinea-Bissau and Nigeria",
-  "description": "Resting-state EEG recorded with a consumer-grade 14-channel Emotiv EPOC headset from people with epilepsy and healthy controls in Guinea-Bissau and Nigeria. The dataset comprises 317 recordings (179 epilepsy, 138 control), totaling about 24 hours, converted from the original Emotiv CSV exports to BIDS in BrainVision format. It supports research on affordable EEG-based epilepsy classification in rural sub-Saharan Africa.",
-  "methods_description": "Resting-state EEG was recorded at 128 Hz with an Emotiv EPOC headset (14 EEG channels in the extended 10/20 system plus 2 gyroscope channels). Recordings lasted from 14 s to 478 s, typically about 5 minutes. Protocols used eyes closed, eyes open, or a combination of the two, and the condition is recorded per participant. Data collection was done with local health workers in two cohorts.",
+  "description": "Resting-state EEG recorded with a consumer-grade 14-channel Emotiv EPOC headset from people with epilepsy and healthy controls in two cohorts, Guinea-Bissau and Nigeria. The BIDS conversion includes 317 subjects with one BrainVision recording each, about 24 hours in total, with eyes-open and eyes-closed protocols. The data support research on affordable EEG-based epilepsy classification in rural sub-Saharan Africa.",
+  "methods_description": "Resting-state EEG was acquired with an Emotiv EPOC headset (14 EEG channels, 2 gyroscope channels, 128 Hz) using eyes-closed and/or eyes-open protocols of about 2-5 minutes. The upstream Emotiv CSV exports were converted to BIDS in BrainVision format, with CapTrak electrode coordinates.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -74,10 +74,10 @@
     ".html",
     ".json",
     ".md",
+    ".py",
     ".tsv",
     ".vhdr",
-    ".vmrk",
-    ".yml"
+    ".vmrk"
   ],
-  "source_hash": "3d901c5e5601301d7b2ddda2f6499f001836f218bb9355c95b86789dfb4dae32"
+  "source_hash": "b3cf73366460bcfb89030060a83d6358bed9574c016e186b65bedced50a064fd"
 }
