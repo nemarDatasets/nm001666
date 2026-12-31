@@ -1,3 +1,6 @@
+1.0.5	2026-12-24
+  - README: new section "Eye states of the Nigeria recordings": eyes_condition closed/open is the upstream first_condition, the state at the start of the recording (receipt in code/receipts).
+  - Version in dataset_description.json set to 1.0.5 (was 1.0.4).
 1.0.4	2026-12-21
   - Removed duplicate contradictory Ethics section from README.md leaving the verified Guinea-Bissau and Ebonyi/Izzi Nigeria EthicsApprovals citing van Hees et al. (2018, Section 2.3, doi:10.1101/324954).
   - Reconciled derivatives/neuralreport/ (README.md, summary.json, report.html) and README.md Derivatives section to 317 subjects, 317 recordings, and 24.25 h (removing stale 321/44.6 h and 'ethics exempt' wording); fixed inaccurate 1.0.3 CHANGES wording and bumped Version to 1.0.4.
